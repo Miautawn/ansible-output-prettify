@@ -1,5 +1,7 @@
 # Ansible Output Prettify
 
+A fork of the original [plugin](https://github.com/roots/ansible-output-prettify) with some fixes to work on my setup
+
 Transform your Ansible playbook output into beautiful console output
 
 ## Features
